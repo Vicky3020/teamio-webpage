@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+nav{
+    background: black;
+    color: white;
+    padding: 20px;
+}
+li,h1,ul{
+    display: inline;
+    
+}
+ul{
+    margin-left: 80%;
+}
+ul{
+    color: gray;
+    cursor: pointer;
+}
+li:hover{
+    color: whitesmoke;
+}
+.para{
+    text-align: center;
+    padding: 10px;
+}
+.image{
+    padding: 20px;
+    background: wheat;
+    display: inline-block;
+    text-align: left;
+
+}
+
